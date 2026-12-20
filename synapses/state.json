@@ -1,7 +1,7 @@
 {
-    "generation_epoch": 138,
-    "cortex_iq": 141.1,
-    "last_t": 1797723005,
-    "quantum_cid": "c41c96b749da94882cd67a253baf8ee750e7e7607c2f184bb9c2692cc6fb2979d9378de66f94428e4582d19f588ca490b6822b90929b3036074625a1ab6de942",
+    "generation_epoch": 139,
+    "cortex_iq": 141.4,
+    "last_t": 1797745104,
+    "quantum_cid": "94a135872d3943cc142207194f7f03f245a8ad0c7799742a957ab1ce38450b8ee5a3f403ac424fffdf2d6d4a386a2135052348a7912a76d4e12051cdb7bec84b",
     "status": "iq_ratchet_ascending"
 }
