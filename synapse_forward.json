@@ -2,8 +2,8 @@
     "contract": "bodhi.cortex.v1",
     "identity": "gemmaruby633-spec/cortex",
     "role": "CORTICAL_COLUMN_NEURON",
-    "epoch": 164,
-    "cortex_iq": 148.9,
-    "quantum_cid": "5173214360b07e739748d44d8073839832d51eddda6e3a81e8c589dd071faee70e83547ecc04d0310713ffa0a0a46df8c61317573dbe6b58909ec5c6921f686c",
+    "epoch": 165,
+    "cortex_iq": 149.2,
+    "quantum_cid": "3499926d41e6a1216e243bf21850c275b9077d1c9103f8be7d348490d8e5d5b1091eb797f249594d0072abf5f43eb2a6d2fd1580663c344af6d06dd3608fc6ec",
     "status": "monotonically_expanding_brain"
 }
